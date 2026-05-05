@@ -1,0 +1,27 @@
+
+{
+  "name": "business-hub-full",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "next-auth": "^4.0.0",
+    "@prisma/client": "latest",
+    "bcryptjs": "^2.4.3",
+    "framer-motion": "^11.0.0",
+    "tailwindcss": "^3.4.0"
+  },
+  "devDependencies": {
+    "prisma": "latest",
+    "typescript": "latest"
+  }
+}
